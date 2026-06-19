@@ -1,0 +1,4 @@
+# Test-only dependencies (not installed in production / on Render).
+# Used by GitHub Actions CI to run the pytest suite.
+pytest==9.1.0
+mongomock==4.3.0
